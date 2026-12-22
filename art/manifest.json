@@ -1,0 +1,566 @@
+{
+ "schemaVersion": 2,
+ "note": "Local test build art manifest (2026-12-22): Skate Crew at Dusk houses, Keno, D34 Torte, and Niveau 10 / 3.-4. Klasse ZH critters.",
+ "assets": [
+  {
+   "file": "art/char-erni.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/char-keno.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/char-rb.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/abzeichen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/apfel.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/auge.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/auto.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/badi.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/baecker.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/ball.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/banane.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/baum.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/baumhaus.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/bett.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/blume.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/brille.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/buch.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/busfahrer.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/butter.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/drache.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/eigentum.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/einladung.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/ende.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/ente.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/ergebnis.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/erlaubnis.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/faehnchen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/fenster.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/freiheit.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/freundschaft.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/frieden.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/fussballplatz.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/gaertner.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/gedanke.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/geheimnis.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/haekchen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/hand.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/handstand.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/haus.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/heizung.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/herz.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/hindernis.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/hund.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/junge.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/kaese.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/katze.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/kennzeichen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/kleidung.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/klettergriff.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/klettern.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/kletterwand.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/kreuzung.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/kuh.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/lampe.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/landschaft.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/lehrer.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/leibchen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/lesen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/maedchen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/maerchen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/maler.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/mannschaft.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/maus.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/messer.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/muedigkeit.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/mutter.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/name.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/raedchen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/reichtum.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/ruebli.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/saenger.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/schnecke.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/schnelligkeit.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/schuh.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/schule.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/schulreise.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/schulweg.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/schwierigkeit.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/schwimmen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/schwimmer.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/sicherheit.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/spielplatz.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/stuhl.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/tasche.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/tasse.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/teilchen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/tennisschlaeger.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/tisch.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/toeff.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/tomate.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/torte.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/tram.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/trottinett.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/tuer.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/uhr.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/velo.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/verpackung.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/wachstum.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/wahrheit.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/wohnung.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/zauberer.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/zeichen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/zeichnung.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/zeitung.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/zuegelwagen.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/critter/zug.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/hat/bunny.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/hat/chef.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/hat/feather.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/hat/flowers.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/hat/goggles.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/hat/paper.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/hat/party.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/hat/pirate.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/hat/sun.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/house-das.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/house-der.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/house-die.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-back.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-book.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-door.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-gear.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-home.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-jar.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-lock.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-next.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-parent.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-pause.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-peek.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-spark.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-speaker.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/icon-turn.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/merkmuetze.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/player-biker.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/player-climber.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/player-keeper.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/player-skater.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/shape-crown.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/shape-shield.svg",
+   "licence": "Own-artwork"
+  },
+  {
+   "file": "art/shape-star.svg",
+   "licence": "Own-artwork"
+  }
+ ]
+}

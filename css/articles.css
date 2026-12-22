@@ -1,0 +1,27 @@
+/* The three article colours. They appear ONLY here and only after a landing (paint/wash), on the houses and in the Word Book frames. */
+.critter.p-der .paint { background: #1F5FFF; }
+.critter.p-die .paint { background: #E0202F; }
+.critter.p-das .paint { background: #2ED35A; }
+.play.wash-soft .critter.p-der .paint { opacity: 0.28; }
+.play.wash-soft .critter.p-die .paint { opacity: 0.28; }
+.play.wash-soft .critter.p-das .paint { opacity: 0.28; }
+.play.wash-normal .critter.p-der .paint { opacity: 0.55; }
+.play.wash-normal .critter.p-die .paint { opacity: 0.55; }
+.play.wash-normal .critter.p-das .paint { opacity: 0.55; }
+.play.wash-off .critter .paint { opacity: 0; }
+.house.der .hname { background: #8DB2FF; color: #14091F; }
+.house.die .hname { background: #FF7F8E; color: #14091F; }
+.house.das .hname { background: #B4F5A6; color: #14091F; }
+.house.der.glow { box-shadow: 0 0 0 6px #1F5FFF; }
+.house.die.glow { box-shadow: 0 0 0 6px #E0202F; }
+.house.das.glow { box-shadow: 0 0 0 6px #2ED35A; }
+.house.glow { animation: glow 1.2s ease-in-out infinite; }
+@keyframes glow { 50% { transform: scale(1.04); } }
+.card.f-der, .nw.f-der { border-color: #1F5FFF; }
+.card.f-die, .nw.f-die { border-color: #E0202F; }
+.card.f-das, .nw.f-das { border-color: #2ED35A; }
+.critter .hat.flash { animation: hop 0.4s; }
+/* fb7b: level end (after sorting) new-word list, article colour as underline */
+.screen.levelend .end-words .nwl.f-der { border-bottom-color: #1F5FFF; }
+.screen.levelend .end-words .nwl.f-die { border-bottom-color: #E0202F; }
+.screen.levelend .end-words .nwl.f-das { border-bottom-color: #2ED35A; }

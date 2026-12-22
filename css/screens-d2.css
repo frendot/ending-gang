@@ -1,0 +1,51 @@
+/* Drop 2 screens (placement, MEET, warm-up, hats, parent stats): PLACEHOLDER styling only.
+   Art direction v2 is coming (course change 2026-12-04); restyle here without touching game code. */
+/* ===== Drop 2 ===== */
+/* placement S3-S5 */
+.placeintro, .placeb, .warmcard, .warmdone, .meet { justify-content: center; gap: 12px; background: #fbf1cf; text-align: center; }
+.placeintro .gang { display: flex; gap: 10px; } .placeintro .gang img { width: 84px; height: 84px; }
+.parta { gap: 8px; background: #fbf1cf; }
+.parta .top { justify-content: center; } .parta .dots { color: var(--soft); font-size: 0.85rem; }
+.parta .hear { position: absolute; right: 16px; top: 12px; }
+.parta .pics { display: flex; gap: 24px; justify-content: center; align-items: center; flex: 1; }
+.parta .pic { width: min(200px, 28vw); height: min(200px, 28vw); border-radius: 26px; padding: 10px; }
+.parta .pic img { width: 100%; height: 100%; }
+.parta .pic.chosen { background: #ece2f6; }
+.placeb .demohouses { display: flex; gap: 14px; } .placeb .demohouses img { width: 96px; height: 96px; }
+/* MEET S10 */
+.meet .meetpic { width: 190px; height: 190px; border-radius: 30px; padding: 10px; } .meet .meetpic img { width: 100%; height: 100%; }
+.meet .meetword { font-size: 1.5rem; font-weight: 700; margin: 0; }
+@media (max-height: 430px) { .meet .meetpic { width: 150px; height: 150px; } .meet h2 { font-size: 1.05rem; } }
+/* warm-up S6 */
+.warmcard { flex-direction: row; gap: 26px; } .warmcard .wchar, .warmdone .wchar { width: 150px; height: 150px; }
+.skipbtn { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); min-height: 52px; font-size: 0.85rem; z-index: 6; }
+.nw.shiny { box-shadow: 0 0 0 3px var(--accent2); }
+/* neutral check (pre / post): no colour, no cheer */
+.play.neutral .critter.painted .paint { opacity: 0; }
+.house.thanks { animation: hop 0.4s ease-out; }
+.play .line.neutral .l1 { background: #fffaf0; border-radius: 12px; display: inline-block; padding: 0 12px; }
+/* hats S13 + worn hats on the houses */
+.house .hhat { position: absolute; left: 34%; top: 47.5%; width: 32%; height: 21.5%; pointer-events: none; }
+.hats { gap: 6px; }
+.hatnext { margin: 0; font-weight: 700; }
+.hatcols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; width: 100%; }
+.hatcol { display: flex; flex-direction: column; align-items: center; gap: 4px; background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 8px; }
+.hhouse { position: relative; width: 110px; height: 110px; } .hhouse > img:first-child { width: 100%; height: 100%; }
+.hhouse .hhat { position: absolute; left: 34%; top: 47.5%; width: 32%; height: 21.5%; }
+.hname2 { margin: 0; font-weight: 700; font-size: 0.85rem; }
+.hatrow { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.hatbtn { flex-direction: column; width: 96px; min-height: 92px; padding: 4px; gap: 2px; font-size: 0.65rem; line-height: 1.1; box-shadow: 0 3px 0 var(--ink); }
+.hatbtn img { width: 60px; height: 40px; }
+.hatbtn.locked { background: #efeadf; color: var(--soft); border-color: #9a94a8; box-shadow: 0 3px 0 #9a94a8; }
+.hatbtn.locked img { filter: brightness(0); opacity: 0.18; }
+.hatbtn.worn { background: var(--accent2); }
+.hatban { position: absolute; right: 18px; top: 14px; display: flex; align-items: center; gap: 8px; background: #fffaf0; border: 3px solid var(--ink); border-radius: 18px; padding: 6px 12px; font-weight: 700; animation: pop 0.5s 0.8s both; }
+.hatban .hb-house { width: 64px; height: 64px; } .hatban .hb-hat { position: absolute; left: 33px; top: 35px; width: 21px; height: 14px; }
+/* parent view, Drop 2 */
+.pcol h3 { margin: 10px 0 2px; font-size: 0.95rem; }
+.prlist { display: flex; flex-direction: column; gap: 4px; }
+.prrow { display: flex; align-items: center; gap: 8px; } .prrow img { width: 34px; height: 34px; }
+.tday { margin-right: 12px; }
+/* fb7b: locked hat names readable (were very faint) */
+.hatbtn.locked { background: #e9e2d2; color: #2b2840; border-color: #6c6680; box-shadow: 0 3px 0 #6c6680; font-size: 0.72rem; font-weight: 700; }
+.hatbtn.locked img { filter: grayscale(1); opacity: 0.55; }

@@ -1,0 +1,9 @@
+/* Miss palette: yellow-grey only (no article colour, no red). */
+.house.hm { animation: hmwob 0.5s; filter: sepia(0.35) saturate(0.6); }
+@keyframes hmwob { 30% { transform: translateX(-6px); } 70% { transform: translateX(6px); } }
+.critter .word .tile.lit { background: #f3e39a; border-color: #8a7f55; }
+.critter .hat.lit { background: #f3e39a; border-color: #8a7f55; }
+.critter .hat.merk.lit { background: #f3e39a; border-radius: 12px; }
+.play .line.rule .l1, .play .line.memory .l1, .play .line.rb .l1 { background: #f6edc2; border-radius: 12px; display: inline-block; padding: 0 12px; }
+.play.locked .houses { filter: grayscale(0.4); }
+.play.locked .peek { opacity: 0.4; }

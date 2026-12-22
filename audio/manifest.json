@@ -1,0 +1,2702 @@
+{
+ "schemaVersion": 2,
+ "note": "Local beta test build (2026-12-22). All 236 voice clips are AI beta (VOICE_SOURCE=ai). Real human voice required before public release. fb7b: removed 10 unused clips. fb7d: removed Ungi's clips voice/char/ungi_1.m4a, voice/char/ungi_2.m4a and the duck squeak audio/fx/ungi.m4a.",
+ "sounds": [
+  {
+   "id": "cheer-der",
+   "file": "audio/fx/cheer-der.m4a",
+   "specId": "E01",
+   "events": [
+    "right_der"
+   ],
+   "what": "one staccato note on a real tuba (F3)",
+   "seconds": 0.8,
+   "source url": "https://freesound.org/s/374200/",
+   "title": "Tuba - staccato - E#3 (Tuba3_stac_F2_v2_rr1_Sum.wav)",
+   "author": "Samulis",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.00-0.80 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "level to -20 dBFS mean",
+    "peak limit",
+    "mono AAC 64 kbps"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "new"
+  },
+  {
+   "id": "cheer-die",
+   "file": "audio/fx/cheer-die.m4a",
+   "specId": "E02",
+   "events": [
+    "right_die"
+   ],
+   "what": "one staccato note on a real trumpet (A3)",
+   "seconds": 0.75,
+   "source url": "https://freesound.org/s/374117/",
+   "title": "Trumpet - staccato - A3 (Sum_SHTrumpet_stac_A2_v3_rr2.wav)",
+   "author": "Samulis",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.00-0.75 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "level to -20 dBFS mean",
+    "peak limit",
+    "mono AAC 64 kbps"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "new"
+  },
+  {
+   "id": "cheer-das",
+   "file": "audio/fx/cheer-das.m4a",
+   "specId": "E03",
+   "events": [
+    "right_das"
+   ],
+   "what": "one note on a real xylophone (F4)",
+   "seconds": 0.65,
+   "source url": "https://freesound.org/s/204643/",
+   "title": "XYLOPHONE F4.wav",
+   "author": "juancamiloorjuela",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.00-0.65 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "level to -20 dBFS mean",
+    "peak limit",
+    "mono AAC 64 kbps"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "new"
+  },
+  {
+   "id": "waddle",
+   "file": "audio/fx/waddle.m4a",
+   "specId": "E07",
+   "events": [
+    "critter_walk"
+   ],
+   "what": "slippers slapping a tiled floor, 2 steps (stand-in for wet flip-flops)",
+   "seconds": 0.75,
+   "source url": "https://freesound.org/s/260118/",
+   "title": "01-22 Footsteps, Tile, Slippers, Running.wav",
+   "author": "SpliceSound",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.60-1.35 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "highpass=f=120",
+    "level to -24 dBFS mean",
+    "peak limit",
+    "mono AAC 64 kbps"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "new"
+  },
+  {
+   "id": "yawn",
+   "file": "audio/fx/yawn.m4a",
+   "specId": "E11",
+   "events": [
+    "idle_yawn"
+   ],
+   "what": "a real adult yawn, sped up x1.5 to fit 1 s",
+   "seconds": 1.01,
+   "source url": "https://freesound.org/s/202105/",
+   "title": "Yawn.wav",
+   "author": "spookymodem",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.20-1.70 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "speed x1.5 (pitch kept)",
+    "level to -24 dBFS mean",
+    "peak limit",
+    "mono AAC 64 kbps"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "new"
+  },
+  {
+   "id": "page",
+   "file": "audio/fx/page.m4a",
+   "specId": "E13",
+   "events": [
+    "book_page"
+   ],
+   "what": "a real newspaper page being turned",
+   "seconds": 0.9,
+   "source url": "https://freesound.org/s/332112/",
+   "title": "newspaper_open_point.wav",
+   "author": "rambler52",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.40-1.30 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "highpass=f=150",
+    "level to -26 dBFS mean",
+    "peak limit",
+    "mono AAC 64 kbps"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "new"
+  },
+  {
+   "id": "sticker",
+   "file": "audio/fx/sticker.m4a",
+   "specId": "E14",
+   "events": [
+    "book_sticker"
+   ],
+   "what": "real sticky tape peeled off (stand-in for a thumb on a sticker sheet)",
+   "seconds": 0.6,
+   "source url": "https://freesound.org/s/422727/",
+   "title": "S_Tear_Tape.wav",
+   "author": "Grubzyy",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.50-1.10 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "level to -26 dBFS mean",
+    "peak limit",
+    "mono AAC 64 kbps"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "new"
+  },
+  {
+   "id": "wobble",
+   "file": "audio/fx/wobble.m4a",
+   "specId": "E15",
+   "events": [
+    "hat_wobble",
+    "tile_wrong"
+   ],
+   "what": "a real ruler snapped on a table edge, vibrating",
+   "seconds": 1,
+   "source url": "https://freesound.org/s/82801/",
+   "title": "snapping ruler vibration.aif",
+   "author": "payattention",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.85-1.85 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "level to -22 dBFS mean",
+    "peak limit",
+    "mono AAC 64 kbps"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "new"
+  },
+  {
+   "id": "spark",
+   "file": "audio/fx/spark.m4a",
+   "specId": "E08",
+   "events": [
+    "spark",
+    "level_end_chime"
+   ],
+   "what": "one small bell",
+   "seconds": 0.39,
+   "source url": "https://freesound.org/s/125145/",
+   "title": "Single Bell 2.wav",
+   "author": "connersaw8",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.00-0.39 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "level to -24 dBFS active RMS",
+    "peak limit -1.5 dBFS",
+    "mono AAC"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "reuse Times Squad ting.m4a"
+  },
+  {
+   "id": "tile",
+   "file": "audio/fx/tile.m4a",
+   "specId": "E12",
+   "events": [
+    "tile_tap",
+    "ending_tap_chime"
+   ],
+   "what": "one small bell (played at a higher rate in the app)",
+   "seconds": 0.39,
+   "source url": "https://freesound.org/s/125145/",
+   "title": "Single Bell 2.wav",
+   "author": "connersaw8",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.00-0.39 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "level to -24 dBFS active RMS",
+    "peak limit -1.5 dBFS",
+    "mono AAC"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "reuse Times Squad ting.m4a"
+  },
+  {
+   "id": "paint",
+   "file": "audio/fx/paint.m4a",
+   "specId": "E09",
+   "events": [
+    "paint_splash"
+   ],
+   "what": "a short wet splat (stand-in for paint on cardboard)",
+   "seconds": 0.37,
+   "source url": "https://freesound.org/s/402402/",
+   "title": "splatter.wav",
+   "author": "MattLeschuck",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.00-0.40 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "pitch -2 st",
+    "level to -20 dBFS active RMS",
+    "peak limit -1.5 dBFS",
+    "mono AAC"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "reuse Times Squad splat.m4a"
+  },
+  {
+   "id": "hm",
+   "file": "audio/fx/hm.m4a",
+   "specId": "E10",
+   "events": [
+    "miss_hm"
+   ],
+   "what": "a soft tap on wood (\"hm?\")",
+   "seconds": 0.35,
+   "source url": "https://freesound.org/s/406278/",
+   "title": "hit - wooden 09.wav",
+   "author": "Anthousai",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.00-0.35 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "level to -21 dBFS active RMS",
+    "peak limit -1.5 dBFS",
+    "mono AAC"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "reuse Times Squad woodtap.m4a"
+  },
+  {
+   "id": "tap",
+   "file": "audio/fx/tap.m4a",
+   "specId": "E17",
+   "events": [
+    "ui_tap"
+   ],
+   "what": "a knock on wood",
+   "seconds": 0.3,
+   "source url": "https://freesound.org/s/144943/",
+   "title": "Knock_1.wav",
+   "author": "Adam_N",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.00-0.30 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "low-pass 3500 Hz",
+    "level to -26 dBFS active RMS",
+    "peak limit -1.5 dBFS",
+    "mono AAC"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "reuse Times Squad tap.m4a"
+  },
+  {
+   "id": "door",
+   "file": "audio/fx/door.m4a",
+   "specId": "E17",
+   "events": [
+    "door_open"
+   ],
+   "what": "a creaky wooden door opening (Share Door)",
+   "seconds": 1,
+   "source url": "https://freesound.org/s/389695/",
+   "title": "Door Open Far.wav",
+   "author": "suspensiondigital",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.40-1.50 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "level to -24 dBFS active RMS",
+    "peak limit -1.5 dBFS",
+    "mono AAC",
+    "Ending Gang: cut to 1.0 s with a 0.15 s fade out"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "reuse Times Squad door.m4a"
+  },
+  {
+   "id": "cheer",
+   "file": "audio/fx/cheer.m4a",
+   "specId": "E18",
+   "events": [
+    "hat_unlock",
+    "rb_dance"
+   ],
+   "what": "a small crowd cheering",
+   "seconds": 1,
+   "source url": "https://freesound.org/s/182571/",
+   "title": "Short Crowd Cheer.flac",
+   "author": "qubodup",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.30-3.40 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "level to -21 dBFS active RMS",
+    "peak limit -1.5 dBFS",
+    "mono AAC",
+    "Ending Gang: cut to 1.0 s with a 0.15 s fade out"
+   ],
+   "kind": "effect",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "reuse Times Squad cheer.m4a"
+  },
+  {
+   "id": "music",
+   "file": "audio/fx/music.m4a",
+   "specId": "E16",
+   "events": [
+    "music"
+   ],
+   "what": "ukulele strumming, quiet background loop (stand-in, music is off by default)",
+   "seconds": 9.1,
+   "source url": "https://freesound.org/s/425542/",
+   "title": "Ukulele.mp3",
+   "author": "Liz_Zabloudil",
+   "licence": "CC0-1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "via": "FSD50K (Zenodo 10.5281/zenodo.4060432; per-clip licence field = CC0), copy from huggingface.co/datasets/Fhrozen/FSD50k",
+   "edits": [
+    "trim 0.10-9.20 s",
+    "fade in/out",
+    "high-pass 40 Hz",
+    "high-pass 60 Hz",
+    "level to -30 dBFS active RMS",
+    "peak limit -1.5 dBFS",
+    "mono AAC"
+   ],
+   "kind": "music",
+   "realRecording": true,
+   "VOICE_SOURCE": null,
+   "listenedBy": null,
+   "status": "reuse Times Squad music.m4a"
+  },
+  {
+   "file": "voice/chunk/maedchen.m4a",
+   "kind": "voice",
+   "text": "das Mädchen",
+   "duration": 0.652,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/maedchen.m4a",
+   "kind": "voice",
+   "text": "Mädchen",
+   "duration": 0.469,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/hund.m4a",
+   "kind": "voice",
+   "text": "der Hund",
+   "duration": 0.483,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/hund.m4a",
+   "kind": "voice",
+   "text": "Hund",
+   "duration": 0.305,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/tisch.m4a",
+   "kind": "voice",
+   "text": "der Tisch",
+   "duration": 0.541,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/tisch.m4a",
+   "kind": "voice",
+   "text": "Tisch",
+   "duration": 0.375,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/stuhl.m4a",
+   "kind": "voice",
+   "text": "der Stuhl",
+   "duration": 0.581,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/stuhl.m4a",
+   "kind": "voice",
+   "text": "Stuhl",
+   "duration": 0.484,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/maus.m4a",
+   "kind": "voice",
+   "text": "die Maus",
+   "duration": 0.543,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/maus.m4a",
+   "kind": "voice",
+   "text": "Maus",
+   "duration": 0.448,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/uhr.m4a",
+   "kind": "voice",
+   "text": "die Uhr",
+   "duration": 0.554,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/uhr.m4a",
+   "kind": "voice",
+   "text": "Uhr",
+   "duration": 0.288,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/haus.m4a",
+   "kind": "voice",
+   "text": "das Haus",
+   "duration": 0.574,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/haus.m4a",
+   "kind": "voice",
+   "text": "Haus",
+   "duration": 0.514,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/lampe.m4a",
+   "kind": "voice",
+   "text": "die Lampe",
+   "duration": 0.642,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/lampe.m4a",
+   "kind": "voice",
+   "text": "Lampe",
+   "duration": 0.454,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/katze.m4a",
+   "kind": "voice",
+   "text": "die Katze",
+   "duration": 0.597,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/katze.m4a",
+   "kind": "voice",
+   "text": "Katze",
+   "duration": 0.433,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/tasche.m4a",
+   "kind": "voice",
+   "text": "die Tasche",
+   "duration": 0.603,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/tasche.m4a",
+   "kind": "voice",
+   "text": "Tasche",
+   "duration": 0.422,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/blume.m4a",
+   "kind": "voice",
+   "text": "die Blume",
+   "duration": 0.595,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/blume.m4a",
+   "kind": "voice",
+   "text": "Blume",
+   "duration": 0.41,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/banane.m4a",
+   "kind": "voice",
+   "text": "die Banane",
+   "duration": 0.729,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/banane.m4a",
+   "kind": "voice",
+   "text": "Banane",
+   "duration": 0.504,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/tomate.m4a",
+   "kind": "voice",
+   "text": "die Tomate",
+   "duration": 0.709,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/tomate.m4a",
+   "kind": "voice",
+   "text": "Tomate",
+   "duration": 0.624,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/brille.m4a",
+   "kind": "voice",
+   "text": "die Brille",
+   "duration": 0.551,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/brille.m4a",
+   "kind": "voice",
+   "text": "Brille",
+   "duration": 0.429,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/ball.m4a",
+   "kind": "voice",
+   "text": "der Ball",
+   "duration": 0.556,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/ball.m4a",
+   "kind": "voice",
+   "text": "Ball",
+   "duration": 0.366,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/buch.m4a",
+   "kind": "voice",
+   "text": "das Buch",
+   "duration": 0.552,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/buch.m4a",
+   "kind": "voice",
+   "text": "Buch",
+   "duration": 0.329,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/bett.m4a",
+   "kind": "voice",
+   "text": "das Bett",
+   "duration": 0.517,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/bett.m4a",
+   "kind": "voice",
+   "text": "Bett",
+   "duration": 0.288,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/schule.m4a",
+   "kind": "voice",
+   "text": "die Schule",
+   "duration": 0.58,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/schule.m4a",
+   "kind": "voice",
+   "text": "Schule",
+   "duration": 0.495,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/torte.m4a",
+   "kind": "voice",
+   "text": "die Torte",
+   "duration": 0.618,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/torte.m4a",
+   "kind": "voice",
+   "text": "Torte",
+   "duration": 0.447,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/schnecke.m4a",
+   "kind": "voice",
+   "text": "die Schnecke",
+   "duration": 0.586,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/schnecke.m4a",
+   "kind": "voice",
+   "text": "Schnecke",
+   "duration": 0.488,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/tasse.m4a",
+   "kind": "voice",
+   "text": "die Tasse",
+   "duration": 0.6,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/tasse.m4a",
+   "kind": "voice",
+   "text": "Tasse",
+   "duration": 0.445,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/ente.m4a",
+   "kind": "voice",
+   "text": "die Ente",
+   "duration": 0.618,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/ente.m4a",
+   "kind": "voice",
+   "text": "Ente",
+   "duration": 0.452,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/kaese.m4a",
+   "kind": "voice",
+   "text": "der Käse",
+   "duration": 0.667,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/kaese.m4a",
+   "kind": "voice",
+   "text": "Käse",
+   "duration": 0.478,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/junge.m4a",
+   "kind": "voice",
+   "text": "der Junge",
+   "duration": 0.546,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/junge.m4a",
+   "kind": "voice",
+   "text": "Junge",
+   "duration": 0.411,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/auge.m4a",
+   "kind": "voice",
+   "text": "das Auge",
+   "duration": 0.65,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/auge.m4a",
+   "kind": "voice",
+   "text": "Auge",
+   "duration": 0.441,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/baum.m4a",
+   "kind": "voice",
+   "text": "der Baum",
+   "duration": 0.552,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/baum.m4a",
+   "kind": "voice",
+   "text": "Baum",
+   "duration": 0.465,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/auto.m4a",
+   "kind": "voice",
+   "text": "das Auto",
+   "duration": 0.64,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/auto.m4a",
+   "kind": "voice",
+   "text": "Auto",
+   "duration": 0.474,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/lehrer.m4a",
+   "kind": "voice",
+   "text": "der Lehrer",
+   "duration": 0.617,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/lehrer.m4a",
+   "kind": "voice",
+   "text": "Lehrer",
+   "duration": 0.528,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/baecker.m4a",
+   "kind": "voice",
+   "text": "der Bäcker",
+   "duration": 0.543,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/baecker.m4a",
+   "kind": "voice",
+   "text": "Bäcker",
+   "duration": 0.433,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/maler.m4a",
+   "kind": "voice",
+   "text": "der Maler",
+   "duration": 0.629,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/maler.m4a",
+   "kind": "voice",
+   "text": "Maler",
+   "duration": 0.503,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/zauberer.m4a",
+   "kind": "voice",
+   "text": "der Zauberer",
+   "duration": 0.777,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/zauberer.m4a",
+   "kind": "voice",
+   "text": "Zauberer",
+   "duration": 0.604,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/saenger.m4a",
+   "kind": "voice",
+   "text": "der Sänger",
+   "duration": 0.605,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/saenger.m4a",
+   "kind": "voice",
+   "text": "Sänger",
+   "duration": 0.465,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/gaertner.m4a",
+   "kind": "voice",
+   "text": "der Gärtner",
+   "duration": 0.672,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/gaertner.m4a",
+   "kind": "voice",
+   "text": "Gärtner",
+   "duration": 0.504,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/schwimmer.m4a",
+   "kind": "voice",
+   "text": "der Schwimmer",
+   "duration": 0.647,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/schwimmer.m4a",
+   "kind": "voice",
+   "text": "Schwimmer",
+   "duration": 0.532,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/kuh.m4a",
+   "kind": "voice",
+   "text": "die Kuh",
+   "duration": 0.47,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/kuh.m4a",
+   "kind": "voice",
+   "text": "Kuh",
+   "duration": 0.342,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/tuer.m4a",
+   "kind": "voice",
+   "text": "die Tür",
+   "duration": 0.553,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/tuer.m4a",
+   "kind": "voice",
+   "text": "Tür",
+   "duration": 0.402,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/hand.m4a",
+   "kind": "voice",
+   "text": "die Hand",
+   "duration": 0.523,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/hand.m4a",
+   "kind": "voice",
+   "text": "Hand",
+   "duration": 0.375,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/zeitung.m4a",
+   "kind": "voice",
+   "text": "die Zeitung",
+   "duration": 0.686,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/zeitung.m4a",
+   "kind": "voice",
+   "text": "Zeitung",
+   "duration": 0.62,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/zeichnung.m4a",
+   "kind": "voice",
+   "text": "die Zeichnung",
+   "duration": 0.839,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/zeichnung.m4a",
+   "kind": "voice",
+   "text": "Zeichnung",
+   "duration": 0.61,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/kreuzung.m4a",
+   "kind": "voice",
+   "text": "die Kreuzung",
+   "duration": 0.779,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/kreuzung.m4a",
+   "kind": "voice",
+   "text": "Kreuzung",
+   "duration": 0.587,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/heizung.m4a",
+   "kind": "voice",
+   "text": "die Heizung",
+   "duration": 0.704,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/heizung.m4a",
+   "kind": "voice",
+   "text": "Heizung",
+   "duration": 0.559,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/kleidung.m4a",
+   "kind": "voice",
+   "text": "die Kleidung",
+   "duration": 0.64,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/kleidung.m4a",
+   "kind": "voice",
+   "text": "Kleidung",
+   "duration": 0.573,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/wohnung.m4a",
+   "kind": "voice",
+   "text": "die Wohnung",
+   "duration": 0.655,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/wohnung.m4a",
+   "kind": "voice",
+   "text": "Wohnung",
+   "duration": 0.488,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/verpackung.m4a",
+   "kind": "voice",
+   "text": "die Verpackung",
+   "duration": 0.682,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/verpackung.m4a",
+   "kind": "voice",
+   "text": "Verpackung",
+   "duration": 0.632,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/einladung.m4a",
+   "kind": "voice",
+   "text": "die Einladung",
+   "duration": 0.88,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/einladung.m4a",
+   "kind": "voice",
+   "text": "Einladung",
+   "duration": 0.63,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/schuh.m4a",
+   "kind": "voice",
+   "text": "der Schuh",
+   "duration": 0.543,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/schuh.m4a",
+   "kind": "voice",
+   "text": "Schuh",
+   "duration": 0.4,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/apfel.m4a",
+   "kind": "voice",
+   "text": "der Apfel",
+   "duration": 0.64,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/apfel.m4a",
+   "kind": "voice",
+   "text": "Apfel",
+   "duration": 0.573,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/busfahrer.m4a",
+   "kind": "voice",
+   "text": "der Busfahrer",
+   "duration": 0.735,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/busfahrer.m4a",
+   "kind": "voice",
+   "text": "Busfahrer",
+   "duration": 0.577,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/mutter.m4a",
+   "kind": "voice",
+   "text": "die Mutter",
+   "duration": 0.56,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/mutter.m4a",
+   "kind": "voice",
+   "text": "Mutter",
+   "duration": 0.454,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/fenster.m4a",
+   "kind": "voice",
+   "text": "das Fenster",
+   "duration": 0.685,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/fenster.m4a",
+   "kind": "voice",
+   "text": "Fenster",
+   "duration": 0.567,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/zug.m4a",
+   "kind": "voice",
+   "text": "der Zug",
+   "duration": 0.502,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/zug.m4a",
+   "kind": "voice",
+   "text": "Zug",
+   "duration": 0.35,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/freiheit.m4a",
+   "kind": "voice",
+   "text": "die Freiheit",
+   "duration": 0.67,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/freiheit.m4a",
+   "kind": "voice",
+   "text": "Freiheit",
+   "duration": 0.549,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/sicherheit.m4a",
+   "kind": "voice",
+   "text": "die Sicherheit",
+   "duration": 0.803,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/sicherheit.m4a",
+   "kind": "voice",
+   "text": "Sicherheit",
+   "duration": 0.68,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/schnelligkeit.m4a",
+   "kind": "voice",
+   "text": "die Schnelligkeit",
+   "duration": 0.789,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/schnelligkeit.m4a",
+   "kind": "voice",
+   "text": "Schnelligkeit",
+   "duration": 0.699,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/schwierigkeit.m4a",
+   "kind": "voice",
+   "text": "die Schwierigkeit",
+   "duration": 0.924,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/schwierigkeit.m4a",
+   "kind": "voice",
+   "text": "Schwierigkeit",
+   "duration": 0.828,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/geheimnis.m4a",
+   "kind": "voice",
+   "text": "das Geheimnis",
+   "duration": 0.896,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/geheimnis.m4a",
+   "kind": "voice",
+   "text": "Geheimnis",
+   "duration": 0.652,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/ergebnis.m4a",
+   "kind": "voice",
+   "text": "das Ergebnis",
+   "duration": 0.86,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/ergebnis.m4a",
+   "kind": "voice",
+   "text": "Ergebnis",
+   "duration": 0.673,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/eigentum.m4a",
+   "kind": "voice",
+   "text": "das Eigentum",
+   "duration": 0.82,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/eigentum.m4a",
+   "kind": "voice",
+   "text": "Eigentum",
+   "duration": 0.662,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/reichtum.m4a",
+   "kind": "voice",
+   "text": "der Reichtum",
+   "duration": 0.718,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/reichtum.m4a",
+   "kind": "voice",
+   "text": "Reichtum",
+   "duration": 0.595,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/klettergriff.m4a",
+   "kind": "voice",
+   "text": "der Klettergriff",
+   "duration": 0.871,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/klettergriff.m4a",
+   "kind": "voice",
+   "text": "Klettergriff",
+   "duration": 0.697,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/spielplatz.m4a",
+   "kind": "voice",
+   "text": "der Spielplatz",
+   "duration": 0.959,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/spielplatz.m4a",
+   "kind": "voice",
+   "text": "Spielplatz",
+   "duration": 0.778,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/mannschaft.m4a",
+   "kind": "voice",
+   "text": "die Mannschaft",
+   "duration": 0.649,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/mannschaft.m4a",
+   "kind": "voice",
+   "text": "Mannschaft",
+   "duration": 0.605,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/freundschaft.m4a",
+   "kind": "voice",
+   "text": "die Freundschaft",
+   "duration": 0.828,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/freundschaft.m4a",
+   "kind": "voice",
+   "text": "Freundschaft",
+   "duration": 0.65,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/landschaft.m4a",
+   "kind": "voice",
+   "text": "die Landschaft",
+   "duration": 0.768,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/landschaft.m4a",
+   "kind": "voice",
+   "text": "Landschaft",
+   "duration": 0.667,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/kletterwand.m4a",
+   "kind": "voice",
+   "text": "die Kletterwand",
+   "duration": 0.802,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/kletterwand.m4a",
+   "kind": "voice",
+   "text": "Kletterwand",
+   "duration": 0.695,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/fussballplatz.m4a",
+   "kind": "voice",
+   "text": "der Fussballplatz",
+   "duration": 1.013,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/fussballplatz.m4a",
+   "kind": "voice",
+   "text": "Fussballplatz",
+   "duration": 0.93,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/tennisschlaeger.m4a",
+   "kind": "voice",
+   "text": "der Tennisschläger",
+   "duration": 0.907,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/tennisschlaeger.m4a",
+   "kind": "voice",
+   "text": "Tennisschläger",
+   "duration": 0.724,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/handstand.m4a",
+   "kind": "voice",
+   "text": "der Handstand",
+   "duration": 0.694,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/handstand.m4a",
+   "kind": "voice",
+   "text": "Handstand",
+   "duration": 0.591,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/baumhaus.m4a",
+   "kind": "voice",
+   "text": "das Baumhaus",
+   "duration": 0.907,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/baumhaus.m4a",
+   "kind": "voice",
+   "text": "Baumhaus",
+   "duration": 0.666,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/hindernis.m4a",
+   "kind": "voice",
+   "text": "das Hindernis",
+   "duration": 0.818,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/hindernis.m4a",
+   "kind": "voice",
+   "text": "Hindernis",
+   "duration": 0.697,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/wachstum.m4a",
+   "kind": "voice",
+   "text": "das Wachstum",
+   "duration": 0.766,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/wachstum.m4a",
+   "kind": "voice",
+   "text": "Wachstum",
+   "duration": 0.634,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/name.m4a",
+   "kind": "voice",
+   "text": "der Name",
+   "duration": 0.552,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/name.m4a",
+   "kind": "voice",
+   "text": "Name",
+   "duration": 0.407,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/gedanke.m4a",
+   "kind": "voice",
+   "text": "der Gedanke",
+   "duration": 0.607,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/gedanke.m4a",
+   "kind": "voice",
+   "text": "Gedanke",
+   "duration": 0.543,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/drache.m4a",
+   "kind": "voice",
+   "text": "der Drache",
+   "duration": 0.604,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/drache.m4a",
+   "kind": "voice",
+   "text": "Drache",
+   "duration": 0.453,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/frieden.m4a",
+   "kind": "voice",
+   "text": "der Frieden",
+   "duration": 0.622,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/frieden.m4a",
+   "kind": "voice",
+   "text": "Frieden",
+   "duration": 0.521,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/erlaubnis.m4a",
+   "kind": "voice",
+   "text": "die Erlaubnis",
+   "duration": 0.776,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/erlaubnis.m4a",
+   "kind": "voice",
+   "text": "Erlaubnis",
+   "duration": 0.804,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/butter.m4a",
+   "kind": "voice",
+   "text": "die Butter",
+   "duration": 0.561,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/butter.m4a",
+   "kind": "voice",
+   "text": "Butter",
+   "duration": 0.375,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/schulreise.m4a",
+   "kind": "voice",
+   "text": "die Schulreise",
+   "duration": 0.808,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/schulreise.m4a",
+   "kind": "voice",
+   "text": "Schulreise",
+   "duration": 0.77,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/ende.m4a",
+   "kind": "voice",
+   "text": "das Ende",
+   "duration": 0.592,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/ende.m4a",
+   "kind": "voice",
+   "text": "Ende",
+   "duration": 0.441,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/messer.m4a",
+   "kind": "voice",
+   "text": "das Messer",
+   "duration": 0.557,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/messer.m4a",
+   "kind": "voice",
+   "text": "Messer",
+   "duration": 0.457,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/herz.m4a",
+   "kind": "voice",
+   "text": "das Herz",
+   "duration": 0.612,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/herz.m4a",
+   "kind": "voice",
+   "text": "Herz",
+   "duration": 0.488,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/velo.m4a",
+   "kind": "voice",
+   "text": "das Velo",
+   "duration": 0.626,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/velo.m4a",
+   "kind": "voice",
+   "text": "Velo",
+   "duration": 0.423,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/tram.m4a",
+   "kind": "voice",
+   "text": "das Tram",
+   "duration": 0.653,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/tram.m4a",
+   "kind": "voice",
+   "text": "Tram",
+   "duration": 0.389,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/trottinett.m4a",
+   "kind": "voice",
+   "text": "das Trottinett",
+   "duration": 0.855,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/trottinett.m4a",
+   "kind": "voice",
+   "text": "Trottinett",
+   "duration": 0.637,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/ruebli.m4a",
+   "kind": "voice",
+   "text": "das Rüebli",
+   "duration": 0.778,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/ruebli.m4a",
+   "kind": "voice",
+   "text": "Rüebli",
+   "duration": 0.619,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/badi.m4a",
+   "kind": "voice",
+   "text": "die Badi",
+   "duration": 0.561,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/badi.m4a",
+   "kind": "voice",
+   "text": "Badi",
+   "duration": 0.411,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/toeff.m4a",
+   "kind": "voice",
+   "text": "der Töff",
+   "duration": 0.466,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/toeff.m4a",
+   "kind": "voice",
+   "text": "Töff",
+   "duration": 0.353,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/wahrheit.m4a",
+   "kind": "voice",
+   "text": "die Wahrheit",
+   "duration": 0.616,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/wahrheit.m4a",
+   "kind": "voice",
+   "text": "Wahrheit",
+   "duration": 0.468,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/muedigkeit.m4a",
+   "kind": "voice",
+   "text": "die Müdigkeit",
+   "duration": 0.78,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/muedigkeit.m4a",
+   "kind": "voice",
+   "text": "Müdigkeit",
+   "duration": 0.603,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/zuegelwagen.m4a",
+   "kind": "voice",
+   "text": "der Zügelwagen",
+   "duration": 0.93,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/zuegelwagen.m4a",
+   "kind": "voice",
+   "text": "Zügelwagen",
+   "duration": 0.733,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/chunk/schulweg.m4a",
+   "kind": "voice",
+   "text": "der Schulweg",
+   "duration": 0.793,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/bare/schulweg.m4a",
+   "kind": "voice",
+   "text": "Schulweg",
+   "duration": 0.68,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/house/der.m4a",
+   "kind": "voice",
+   "text": "Der Blitz",
+   "duration": 0.508,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/house/die.m4a",
+   "kind": "voice",
+   "text": "Die Flamme",
+   "duration": 0.57,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/house/das.m4a",
+   "kind": "voice",
+   "text": "Das Monster",
+   "duration": 0.735,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rule/chen.m4a",
+   "kind": "voice",
+   "text": "-chen = immer das",
+   "duration": 1.364,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rule/e.m4a",
+   "kind": "voice",
+   "text": "-e = meistens die",
+   "duration": 1.282,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rule/er.m4a",
+   "kind": "voice",
+   "text": "-er bei Personen = der",
+   "duration": 1.213,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rule/ung.m4a",
+   "kind": "voice",
+   "text": "-ung = immer die",
+   "duration": 1.111,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rule/heit.m4a",
+   "kind": "voice",
+   "text": "-heit = immer die",
+   "duration": 1.105,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rule/keit.m4a",
+   "kind": "voice",
+   "text": "-keit = immer die",
+   "duration": 1.169,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rule/schaft.m4a",
+   "kind": "voice",
+   "text": "-schaft = immer die",
+   "duration": 1.345,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rule/nis.m4a",
+   "kind": "voice",
+   "text": "-nis = meistens das",
+   "duration": 1.549,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rule/tum.m4a",
+   "kind": "voice",
+   "text": "-tum = meistens das",
+   "duration": 1.601,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rule/compound.m4a",
+   "kind": "voice",
+   "text": "Grundwort = letztes Wort bestimmt den Artikel",
+   "duration": 2.625,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/char/keno_1.m4a",
+   "kind": "voice",
+   "text": "Hey! Ich bin Keno aus der Crew!",
+   "duration": 1.73,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/char/keno_2.m4a",
+   "kind": "voice",
+   "text": "Alles auf -chen ist immer das!",
+   "duration": 1.451,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/char/erni_1.m4a",
+   "kind": "voice",
+   "text": "Hallo! Ich bin Erni der Erfinder!",
+   "duration": 2.053,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/char/erni_2.m4a",
+   "kind": "voice",
+   "text": "Meine Maschine toastet Socken!",
+   "duration": 1.509,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/reveal/maedchen.m4a",
+   "kind": "voice",
+   "text": "Sie ist ein Mädchen, aber das Wort ist das Mädchen. -chen ist immer das!",
+   "duration": 4.046,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rb/kaese.m4a",
+   "kind": "voice",
+   "text": "Ich bin Käse, ich mache, was ich will!",
+   "duration": 1.887,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rb/junge.m4a",
+   "kind": "voice",
+   "text": "Ich ende auf -e, aber ich bin ein Junge: der Junge!",
+   "duration": 2.558,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rb/auge.m4a",
+   "kind": "voice",
+   "text": "Ich ende auf -e, aber ich bin das Auge!",
+   "duration": 2.057,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rb/mutter.m4a",
+   "kind": "voice",
+   "text": "Ich ende auf -er, aber ich bin eine Frau: die Mutter!",
+   "duration": 2.929,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/rb/fenster.m4a",
+   "kind": "voice",
+   "text": "Fenster ist keine Person, darum nicht der: das Fenster!",
+   "duration": 3.069,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/fix/look.m4a",
+   "kind": "voice",
+   "text": "Schau:",
+   "duration": 0.399,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/fix/memory_lead.m4a",
+   "kind": "voice",
+   "text": "Merk dir das Wort:",
+   "duration": 0.915,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/fix/rb_lead.m4a",
+   "kind": "voice",
+   "text": "Achtung, Regelbrecher! Das ist",
+   "duration": 2.055,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/fix/drag.m4a",
+   "kind": "voice",
+   "text": "Zieh es ins richtige Haus.",
+   "duration": 1.326,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/peek/memory.m4a",
+   "kind": "voice",
+   "text": "Merk dir das Wort!",
+   "duration": 0.919,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/peek/rb.m4a",
+   "kind": "voice",
+   "text": "Achtung, ein Regelbrecher!",
+   "duration": 1.506,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/peek/cap.m4a",
+   "kind": "voice",
+   "text": "Schon 3x geguckt. Du schaffst das!",
+   "duration": 1.844,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/ui/los.m4a",
+   "kind": "voice",
+   "text": "Los!",
+   "duration": 0.413,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/ui/gut.m4a",
+   "kind": "voice",
+   "text": "Gut gemacht!",
+   "duration": 0.652,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/ui/super.m4a",
+   "kind": "voice",
+   "text": "Super!",
+   "duration": 0.508,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/ui/fertig.m4a",
+   "kind": "voice",
+   "text": "Fertig!",
+   "duration": 0.503,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/ui/schau.m4a",
+   "kind": "voice",
+   "text": "Schau mal!",
+   "duration": 0.649,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/test/fail.m4a",
+   "kind": "voice",
+   "text": "Lass uns das zusammen spielen!",
+   "duration": 1.578,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/place/intro.m4a",
+   "kind": "voice",
+   "text": "Die Bande lernt dich kennen.",
+   "duration": 1.245,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/place/tap.m4a",
+   "kind": "voice",
+   "text": "Tippe das Bild.",
+   "duration": 0.742,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/place/danke.m4a",
+   "kind": "voice",
+   "text": "Danke.",
+   "duration": 0.425,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  },
+  {
+   "file": "voice/place/houses.m4a",
+   "kind": "voice",
+   "text": "Jetzt die Häuser.",
+   "duration": 0.818,
+   "VOICE_SOURCE": "ai",
+   "licence": "Test-AI",
+   "author": "Piper de_DE-thorsten-high (internal beta test only)",
+   "source url": "local-piper-tts"
+  }
+ ]
+}
